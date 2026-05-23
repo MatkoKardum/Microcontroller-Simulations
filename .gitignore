@@ -1,0 +1,14 @@
+﻿*.hex
+*.asm
+*.casm
+*.cof
+*.obj
+*.map
+*.lst
+*.stat
+*.tree
+*.msg.txt
+*.pdsbak
+*.workspace
+*.fcf.001
+stepper/Project Backups/
