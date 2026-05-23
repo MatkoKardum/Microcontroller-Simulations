@@ -58,6 +58,5 @@ Microcontroller-Simulations/
 
 ---
 
-## Author
 
 *Developed by Matej Kardum*
